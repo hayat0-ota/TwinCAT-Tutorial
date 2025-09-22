@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN" Id="{c127b3ed-65e1-4d98-91c3-73643168dcf1}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+	/// プログラム呼び出し回数
+	CycleCount : DINT;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[CycleCount := CycleCount + 1;]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
