@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN2" Id="{84fdd952-3bad-4309-ab5c-f92d3e6d8f3b}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN2
+VAR
+	CycleDoubleCount : DINT;
+	
+	/// MAINプログラムのデータ
+	MainProgramData : DINT;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[CycleDoubleCount := CycleDoubleCount + 1;
+
+// 共有データの値をローカル変数に格納する
+MainProgramData := GVL_Var.SharedData;]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>

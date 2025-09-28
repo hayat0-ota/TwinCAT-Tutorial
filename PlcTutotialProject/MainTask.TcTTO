@@ -7,6 +7,9 @@
     <PouCall>
       <Name>MAIN</Name>
     </PouCall>
+    <PouCall>
+      <Name>MAIN2</Name>
+    </PouCall>
     <TaskFBGuid>{d19d07f5-6596-4056-b1a1-fbffc16d1f61}</TaskFBGuid>
     <Fb_init>{93d9f0c9-cc4e-4544-a98a-d69b1560ba9d}</Fb_init>
     <Fb_exit>{1e58cb41-2f20-4f63-a2f5-c562bef374df}</Fb_exit>

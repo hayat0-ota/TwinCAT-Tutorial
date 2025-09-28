@@ -18,10 +18,17 @@
     <LibraryReferences>{797ea81d-f619-4143-8f41-933b59d986fc}</LibraryReferences>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="GVLs\GVL_Var.TcGVL">
+      <SubType>Code</SubType>
+      <LinkAlways>true</LinkAlways>
+    </Compile>
     <Compile Include="MainTask.TcTTO">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="POUs\MAIN.TcPOU">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="POUs\MAIN2.TcPOU">
       <SubType>Code</SubType>
     </Compile>
   </ItemGroup>

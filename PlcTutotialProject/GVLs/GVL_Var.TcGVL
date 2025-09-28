@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <GVL Name="GVL_Var" Id="{0849fc4d-019c-4f1a-b654-f41ec179566a}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+VAR_GLOBAL
+	/// プログラム間共有データ
+	SharedData : DINT;
+END_VAR]]></Declaration>
+  </GVL>
+</TcPlcObject>

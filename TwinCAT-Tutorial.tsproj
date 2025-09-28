@@ -10,7 +10,7 @@
 		</System>
 		<Plc>
 			<Project GUID="{9422F5B5-993D-434D-A023-D3C590DB5082}" Name="PlcTutotialProject" PrjFilePath="PlcTutotialProject\PlcTutotialProject.plcproj" TmcFilePath="PlcTutotialProject\PlcTutotialProject.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" SymbolicMapping="true">
-				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{B001CC4B-4B88-C38A-E616-15135ADC9E6E}">
+				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{E485302F-CDB9-82A3-F13D-2A3FB70E02FA}" TmcPath="PlcTutotialProject\PlcTutotialProject.tmc">
 					<Name>PlcTutotialProject Instance</Name>
 					<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
 					<Contexts>
